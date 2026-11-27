@@ -1,0 +1,12 @@
+# Raw assessment dataset (698 MB) — excluded from repository
+RA_Technical Assessment/
+
+# OS & Python artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.zip

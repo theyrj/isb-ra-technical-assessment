@@ -1,0 +1,407 @@
+{
+  "01_accounting_jobs": {
+    "function_area": "Accounting Jobs",
+    "link": "https://www.naukri.com/accounting-jobs?xt=catsrch&qf[]=1",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 99,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "02_interior_design_jobs": {
+    "function_area": "Interior Design Jobs",
+    "link": "https://www.naukri.com/interior-design-jobs?xt=catsrch&qf[]=2",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "03_bank_jobs": {
+    "function_area": "Bank Jobs",
+    "link": "https://www.naukri.com/bank-jobs?xt=catsrch&qf[]=6",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "04_content_writing_jobs": {
+    "function_area": "Content Writing Jobs",
+    "link": "https://www.naukri.com/content-writing-jobs?xt=catsrch&qf[]=5",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "05_consultant_jobs": {
+    "function_area": "Consultant Jobs",
+    "link": "https://www.naukri.com/consultant-jobs?xt=catsrch&qf[]=9",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "06_engineering_jobs": {
+    "function_area": "Engineering Jobs",
+    "link": "https://www.naukri.com/engineering-jobs?xt=catsrch&qf[]=21",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "07_export_import_jobs": {
+    "function_area": "Export Import Jobs",
+    "link": "https://www.naukri.com/export-import-jobs?xt=catsrch&qf[]=10",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "08_merchandiser_jobs": {
+    "function_area": "Merchandiser Jobs",
+    "link": "https://www.naukri.com/merchandiser-jobs?xt=catsrch&qf[]=10",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "09_security_jobs": {
+    "function_area": "Security Jobs",
+    "link": "https://www.naukri.com/security-jobs?xt=catsrch&qf[]=45",
+    "pages_scraped": 3,
+    "max_pages_cap": 5,
+    "rows_collected": 59,
+    "stop_reason": "end_of_pages",
+    "last_updated": "2026-11-27"
+  },
+  "10_hr_jobs": {
+    "function_area": "HR Jobs",
+    "link": "https://www.naukri.com/hr-jobs?xt=catsrch&qf[]=12",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "11_hotel_jobs": {
+    "function_area": "Hotel Jobs",
+    "link": "https://www.naukri.com/hotel-jobs?xt=catsrch&qf[]=4",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 99,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "12_application_programming_jobs": {
+    "function_area": "Application Programming Jobs",
+    "link": "https://www.naukri.com/application-programming-jobs?xt=catsrch&qf[]=24.01",
+    "pages_scraped": 2,
+    "max_pages_cap": 5,
+    "rows_collected": 40,
+    "stop_reason": "end_of_pages",
+    "last_updated": "2026-11-27"
+  },
+  "13_client_server_jobs": {
+    "function_area": "Client Server Jobs",
+    "link": "https://www.naukri.com/client-server-jobs?xt=catsrch&qf[]=24.02",
+    "pages_scraped": 2,
+    "max_pages_cap": 5,
+    "rows_collected": 40,
+    "stop_reason": "end_of_pages",
+    "last_updated": "2026-11-27"
+  },
+  "14_dba_jobs": {
+    "function_area": "DBA Jobs",
+    "link": "https://www.naukri.com/dba-jobs?xt=catsrch&qf[]=24.03",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 99,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "15_ecommerce_jobs": {
+    "function_area": "Ecommerce Jobs",
+    "link": "https://www.naukri.com/ecommerce-jobs?xt=catsrch&qf[]=24.12",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "16_erp_jobs": {
+    "function_area": "ERP Jobs",
+    "link": "https://www.naukri.com/erp-jobs?xt=catsrch&qf[]=24.04",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "17_vlsi_jobs": {
+    "function_area": "VLSI Jobs",
+    "link": "https://www.naukri.com/vlsi-jobs?xt=catsrch&qf[]=24.05",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "18_mainframe_jobs": {
+    "function_area": "Mainframe Jobs",
+    "link": "https://www.naukri.com/mainframe-jobs?xt=catsrch&qf[]=24.13",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "19_middleware_jobs": {
+    "function_area": "Middleware Jobs",
+    "link": "https://www.naukri.com/middleware-jobs?xt=catsrch&qf[]=24.15",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "20_mobile_jobs": {
+    "function_area": "Mobile Jobs",
+    "link": "https://www.naukri.com/mobile-jobs?xt=catsrch&qf[]=24.14",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 99,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "21_network_administrator_jobs": {
+    "function_area": "Network administrator Jobs",
+    "link": "https://www.naukri.com/network-administrator-jobs?xt=catsrch&qf[]=24.06",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "22_it_jobs": {
+    "function_area": "IT Jobs",
+    "link": "https://www.naukri.com/information-technology-jobs?xt=catsrch&qf[]=24",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 99,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "23_testing_jobs": {
+    "function_area": "Testing Jobs",
+    "link": "https://www.naukri.com/testing-jobs?xt=catsrch&qf[]=24.08",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "24_system_programming_jobs": {
+    "function_area": "System Programming Jobs",
+    "link": "https://www.naukri.com/system-programming-jobs?xt=catsrch&qf[]=24.09",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "25_edp_jobs": {
+    "function_area": "EDP Jobs",
+    "link": "https://www.naukri.com/edp-jobs?xt=catsrch&qf[]=24.11",
+    "pages_scraped": 4,
+    "max_pages_cap": 5,
+    "rows_collected": 80,
+    "stop_reason": "end_of_pages",
+    "last_updated": "2026-11-27"
+  },
+  "26_telecom_software_jobs": {
+    "function_area": "Telecom Software Jobs",
+    "link": "https://www.naukri.com/telecom-software-jobs?xt=catsrch&qf[]=24.10",
+    "pages_scraped": 2,
+    "max_pages_cap": 5,
+    "rows_collected": 40,
+    "stop_reason": "end_of_pages",
+    "last_updated": "2026-11-27"
+  },
+  "27_telecom_jobs": {
+    "function_area": "Telecom Jobs",
+    "link": "https://www.naukri.com/telecom-jobs?xt=catsrch&qf[]=37",
+    "pages_scraped": 2,
+    "max_pages_cap": 5,
+    "rows_collected": 40,
+    "stop_reason": "end_of_pages",
+    "last_updated": "2026-11-27"
+  },
+  "28_bpo_jobs": {
+    "function_area": "BPO Jobs",
+    "link": "https://www.naukri.com/bpo-jobs?xt=catsrch&qf[]=8",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "29_legal_jobs": {
+    "function_area": "Legal Jobs",
+    "link": "https://www.naukri.com/legal-jobs?xt=catsrch&qf[]=13",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "30_marketing_jobs": {
+    "function_area": "Marketing Jobs",
+    "link": "https://www.naukri.com/marketing-jobs?xt=catsrch&qf[]=15",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "31_packaging_jobs": {
+    "function_area": "Packaging Jobs",
+    "link": "https://www.naukri.com/packaging-jobs?xt=catsrch&qf[]=18",
+    "pages_scraped": 2,
+    "max_pages_cap": 5,
+    "rows_collected": 40,
+    "stop_reason": "end_of_pages",
+    "last_updated": "2026-11-27"
+  },
+  "32_pharma_jobs": {
+    "function_area": "Pharma Jobs",
+    "link": "https://www.naukri.com/pharma-jobs?xt=catsrch&qf[]=16",
+    "pages_scraped": 2,
+    "max_pages_cap": 5,
+    "rows_collected": 40,
+    "stop_reason": "end_of_pages",
+    "last_updated": "2026-11-27"
+  },
+  "33_maintenance_jobs": {
+    "function_area": "Maintenance Jobs",
+    "link": "https://www.naukri.com/maintenance-jobs?xt=catsrch&qf[]=19",
+    "pages_scraped": 2,
+    "max_pages_cap": 5,
+    "rows_collected": 40,
+    "stop_reason": "end_of_pages",
+    "last_updated": "2026-11-27"
+  },
+  "34_logistics_jobs": {
+    "function_area": "Logistics Jobs",
+    "link": "https://www.naukri.com/logistics-jobs?xt=catsrch&qf[]=14",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "35_sales_jobs": {
+    "function_area": "Sales Jobs",
+    "link": "https://www.naukri.com/sales-jobs?xt=catsrch&qf[]=22",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "36_secretary_jobs": {
+    "function_area": "Secretary Jobs",
+    "link": "https://www.naukri.com/secretary-jobs?xt=catsrch&qf[]=11",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "37_corporate_planning_jobs": {
+    "function_area": "Corporate Planning Jobs",
+    "link": "https://www.naukri.com/corporate-planning-jobs?xt=catsrch&qf[]=7",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "38_site_engineering_jobs": {
+    "function_area": "Site Engineering Jobs",
+    "link": "https://www.naukri.com/site-engineering-jobs?xt=catsrch&qf[]=20",
+    "pages_scraped": 3,
+    "max_pages_cap": 5,
+    "rows_collected": 60,
+    "stop_reason": "end_of_pages",
+    "last_updated": "2026-11-27"
+  },
+  "39_film_jobs": {
+    "function_area": "Film Jobs",
+    "link": "https://www.naukri.com/film-jobs?xt=catsrch&qf[]=43",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "40_teacher_jobs": {
+    "function_area": "Teacher Jobs",
+    "link": "https://www.naukri.com/teaching-jobs?xt=catsrch&qf[]=36",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "41_airline_jobs": {
+    "function_area": "Airline Jobs",
+    "link": "https://www.naukri.com/airline-jobs?xt=catsrch&qf[]=44",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 99,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "42_graphic_designer_jobs": {
+    "function_area": "Graphic Designer Jobs",
+    "link": "https://www.naukri.com/graphic-designer-jobs?xt=catsrch&qf[]=3",
+    "pages_scraped": 3,
+    "max_pages_cap": 5,
+    "rows_collected": 60,
+    "stop_reason": "end_of_pages",
+    "last_updated": "2026-11-27"
+  },
+  "43_shipping_jobs": {
+    "function_area": "Shipping Jobs",
+    "link": "https://www.naukri.com/shipping-jobs?xt=catsrch&qf[]=82",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "44_analytics_jobs": {
+    "function_area": "Analytics Jobs",
+    "link": "https://www.naukri.com/analytics-jobs?xt=catsrch&qf[]=81",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  },
+  "45_business_intelligence_jobs": {
+    "function_area": "Business Intelligence Jobs",
+    "link": "https://www.naukri.com/business-intelligence-jobs?xt=catsrch&qf[]=81",
+    "pages_scraped": 5,
+    "max_pages_cap": 5,
+    "rows_collected": 100,
+    "stop_reason": "completed_max_pages",
+    "last_updated": "2026-11-27"
+  }
+}
